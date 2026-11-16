@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Commander: Self-hosted control plane for game servers">
+  <style>
+    .word { font: 700 64px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; letter-spacing: -2px; fill: #ededef; }
+    .label { font: 600 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #4cb4ff; letter-spacing: 1px; }
+    .tag { font: 400 22px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #8b8b94; }
+    .mono { font: 500 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5c5c66; }
+  </style>
+  <defs>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#4cb4ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#4cb4ff"/>
+      <stop offset="1" stop-color="#3ecf8e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".78" cy=".45" r=".5">
+      <stop offset="0" stop-color="#4cb4ff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#4cb4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="298" rx="18" fill="#0a0a0b" stroke="#232327" stroke-width="2"/>
+  <rect x="1" y="1" width="1278" height="298" rx="18" fill="url(#halo)"/>
+  <rect x="80" y="1" width="1120" height="2" fill="url(#edge)"/>
+  <text x="84" y="140" class="word">Commander</text>
+  
+  <text x="88" y="190" class="tag">Self-hosted control plane for game servers</text>
+  <rect x="780" y="60" width="440" height="180" rx="12" fill="#111113" stroke="#232327"/>
+  <text x="862" y="103" text-anchor="end" class="mono">node-01</text><circle cx="884" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="884" cy="99" r="5" fill="#3ecf8e"/><circle cx="914" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="914" cy="99" r="5" fill="#3ecf8e"/><circle cx="944" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="944" cy="99" r="5" fill="#3ecf8e"/><circle cx="974" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="974" cy="99" r="5" fill="#3ecf8e"/><circle cx="1004" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1004" cy="99" r="5" fill="#3ecf8e"/><circle cx="1034" cy="99" r="9" fill="#4cb4ff" opacity=".16"/><circle cx="1034" cy="99" r="5" fill="#4cb4ff"/><circle cx="1064" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1064" cy="99" r="5" fill="#3ecf8e"/><circle cx="1094" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1094" cy="99" r="5" fill="#3ecf8e"/><circle cx="1124" cy="99" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1124" cy="99" r="5" fill="#3ecf8e"/><circle cx="1154" cy="99" r="5" fill="#3a3a40"/><text x="862" y="137" text-anchor="end" class="mono">node-02</text><circle cx="884" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="884" cy="133" r="5" fill="#3ecf8e"/><circle cx="914" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="914" cy="133" r="5" fill="#3ecf8e"/><circle cx="944" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="944" cy="133" r="5" fill="#3ecf8e"/><circle cx="974" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="974" cy="133" r="5" fill="#3ecf8e"/><circle cx="1004" cy="133" r="9" fill="#f0b429" opacity=".16"/><circle cx="1004" cy="133" r="5" fill="#f0b429"/><circle cx="1034" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1034" cy="133" r="5" fill="#3ecf8e"/><circle cx="1064" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1064" cy="133" r="5" fill="#3ecf8e"/><circle cx="1094" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1094" cy="133" r="5" fill="#3ecf8e"/><circle cx="1124" cy="133" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1124" cy="133" r="5" fill="#3ecf8e"/><text x="862" y="171" text-anchor="end" class="mono">node-03</text><circle cx="884" cy="167" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="884" cy="167" r="5" fill="#3ecf8e"/><circle cx="914" cy="167" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="914" cy="167" r="5" fill="#3ecf8e"/><circle cx="944" cy="167" r="9" fill="#f2555a" opacity=".16"/><circle cx="944" cy="167" r="5" fill="#f2555a"/><circle cx="974" cy="167" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="974" cy="167" r="5" fill="#3ecf8e"/><circle cx="1004" cy="167" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1004" cy="167" r="5" fill="#3ecf8e"/><circle cx="1034" cy="167" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1034" cy="167" r="5" fill="#3ecf8e"/><circle cx="1064" cy="167" r="9" fill="#4cb4ff" opacity=".16"/><circle cx="1064" cy="167" r="5" fill="#4cb4ff"/><circle cx="1094" cy="167" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1094" cy="167" r="5" fill="#3ecf8e"/><text x="862" y="205" text-anchor="end" class="mono">node-04</text><circle cx="884" cy="201" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="884" cy="201" r="5" fill="#3ecf8e"/><circle cx="914" cy="201" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="914" cy="201" r="5" fill="#3ecf8e"/><circle cx="944" cy="201" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="944" cy="201" r="5" fill="#3ecf8e"/><circle cx="974" cy="201" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="974" cy="201" r="5" fill="#3ecf8e"/><circle cx="1004" cy="201" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1004" cy="201" r="5" fill="#3ecf8e"/><circle cx="1034" cy="201" r="9" fill="#3ecf8e" opacity=".16"/><circle cx="1034" cy="201" r="5" fill="#3ecf8e"/><circle cx="1064" cy="201" r="5" fill="#3a3a40"/>
+</svg>
